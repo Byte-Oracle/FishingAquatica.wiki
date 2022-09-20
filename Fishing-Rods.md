@@ -8,7 +8,7 @@ Tier 2 - 32 Durability
 
 Tier 2 - 128 Durability
 
-# Diamond Fishing Rod\
+# Diamond Fishing Rod
 ![javaw_25ZCuOwJBA](https://user-images.githubusercontent.com/9503337/190289836-73daa0c2-4ca9-40fa-89a5-f6a55d59f552.png)
 
 Tier 3 - 256 Durability
